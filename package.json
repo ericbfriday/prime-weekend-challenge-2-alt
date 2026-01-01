@@ -4,9 +4,9 @@
   "description": "Weekend Challenge 2 ===",
   "main": "server.js",
   "dependencies": {
-    "body-parser": "^1.17.2",
-    "express": "^4.15.4",
-    "underscore": "^1.8.3"
+    "body-parser": "^1.20.3",
+    "express": "^4.22.0",
+    "underscore": "^1.12.1"
   },
   "devDependencies": {},
   "scripts": {
